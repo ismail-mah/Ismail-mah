@@ -14,7 +14,7 @@ Passionate about building **secure, scalable, and user-friendly web applications
 ### Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=About.me&logoColor=white)](https://ismailma.netlify.app) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-m-adam-b784259b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-adam-b784259b/)
 
 ---
 
